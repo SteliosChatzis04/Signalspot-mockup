@@ -1,9 +1,13 @@
 # SignalSpot - clickable Phase 1 prototype
 
+**[Open the live prototype](https://stelioschatzis04.github.io/Signalspot-mockup/)**
+
+An interactive design prototype of **SignalSpot**, an Android app that measures WiFi and draws a floor-plan signal heatmap. It shows the planned screens and flows only. It is **not the real app**: there is no real WiFi, GPS, camera, share or notification here.
+
 Single self-contained file: `index.html` (inline CSS and JS, no network, no external fonts or icons).
 Open it by double-clicking, or from a terminal: `start "" index.html` (Windows). Any current Chrome, Edge or Firefox works.
 
-Governing specs (the spines win over this prototype on any conflict): `../../DESIGN.md` (tokens, light and dark) and `../../EXPERIENCE.md` (screens, states, microcopy, flows). The prototype follows them; where it had to invent something it is listed under "Deviations".
+The prototype follows the design specs of the main SignalSpot project (design tokens for light and dark, and the screens, states, microcopy and flows); those spec files are not part of this repository. Where the prototype had to invent something, it is listed under "Deviations".
 
 ## Controls (left strip, outside the phone)
 
@@ -67,3 +71,7 @@ Seeded in Patras: 7 spots (6 on the map, 1 without location, 1 not measured), 11
 - Trend chart band guides drawn at 50 percent alpha instead of 30 so they print visibly.
 - Cold-load progress state of the Home card and the "Image not found" plan state are not shown as presets (the latter appears if you jump to Heatmap with no plans).
 - Dynamic type, TalkBack custom actions and real haptics cannot be shown; ARIA labels, 48 px hit areas and keyboard Delete on spot rows are in place.
+
+## License
+
+Released under the [MIT License](LICENSE).
